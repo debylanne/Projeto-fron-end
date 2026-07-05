@@ -24,11 +24,9 @@ header{
     width:90%;
     margin:auto;
     padding:35px 0;
-
     display:flex;
     justify-content:space-between;
     align-items:center;
-
     border-bottom:1px solid #000000;
 }
 
@@ -131,16 +129,8 @@ nav a:hover{
 
 .women{
     width:80%;
-    margin:0 auto 150px;
+    margin:0 auto 80px;
     text-align:center;
-}
-
-
-.women span{
-    text-transform:uppercase;
-    letter-spacing:4px;
-    color:#000000;
-    font-size:13px;
 }
 
 
@@ -157,6 +147,7 @@ nav a:hover{
     display:flex;
     justify-content:center;
     gap:40px;
+    margin-bottom:50px;
 }
 
 
@@ -191,13 +182,6 @@ nav a:hover{
     text-align:center;
 }
 
-
-.about span{
-    text-transform:uppercase;
-    letter-spacing:4px;
-    color:#000000;
-    font-size:13px;
-}
 
 
 .about h2{
@@ -248,4 +232,32 @@ footer{
 
     text-align:center;
 
+}
+
+
+.historia{
+    width: 80%;
+    max-width: 1000px;
+    margin: 100px auto;
+}
+
+.historia h2{
+    text-align: center;
+    font-size: 60px;
+    margin-bottom: 50px;
+}
+
+.historia h3{
+    text-align: center;
+    font-size: 28px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.historia p{
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 25px;
 }
